@@ -1,2 +1,13 @@
-# skin-checker-app-v2
-Cosmetic Science Skin Checker Ver.2
+# Skin Checker Ver.2.2
+第一薬科大学向けの化粧品科学・肌測定体験アプリ。
+
+公開先: https://hiromichinakahara123.github.io/skin-checker-app-v2/
+
+## 2.2 更新内容
+- スマートフォンのトップ・結果画面を再設計
+- 肌タイプ別アイコン、ケアテーマ、判定理由、レーダー・分類図を刷新
+- CSS/JSのURLにバージョンを付けキャッシュ混在を回避
+- 一般利用者向け画面から参考文献を削除（根拠はDESIGN.mdに保持）
+- 端末内処理、外部APIなし、測定値・画像の永続保存なし
+
+公開反映・実機テストは別途確認が必要です。
