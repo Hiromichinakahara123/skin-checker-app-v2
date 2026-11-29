@@ -1,23 +1,23 @@
-# Skin Checker Ver.2.0
+# Skin Checker Ver.2.2 設計・監修資料
 
-スマートフォン優先の静的Webアプリ。現行Streamlit版とは独立。
+## 画面
+スマートフォン優先。トップの特徴タグ、肌タイプ別SVGアイコン、ケアテーマ、分類理由、目盛り・点・数値を備えたレーダー、区分とマーカーを備えた分類図。動きを減らす端末設定に対応。
 
-## 公開
-GitHub Pages: Settings > Pages > Deploy from a branch > main / (root) > Save。
-Cloudflare Pagesでも公開可。ビルド不要、公開ディレクトリはリポジトリルート。
+## 科学的方針
+現行の水分・油分閾値を保持。機器別妥当性は未検証。弾力・明るさは優劣判定に使用しない。成分説明は一般的な作用・処方・注意事項を提示し、治療効果を断定しない。文献は利用者画面に表示せず、開発監修用に保持する。
 
-## 仕様
-0〜100の整数4項目を明示入力。現行の水分・油分の分類境界を保持。弾力・明るさの成分推奨への利用は機器別根拠が確認できるまで保留。写真機能は画像全体のRGB由来輝度・分散・赤成分差の教育的表示のみ。
+## 確認した資料
+- Skin 101: Understanding the Fundamentals of Skin Barrier Physiology: https://pmc.ncbi.nlm.nih.gov/articles/PMC11896616/
+- The Skin Barrier and Moisturization: https://pubmed.ncbi.nlm.nih.gov/37717558/
+- The skin barrier: an extraordinary interface with an exceptional lipid organization: https://pubmed.ncbi.nlm.nih.gov/37666282/
+- The role of ceramides in skin barrier function and the importance of their correct formulation for skincare applications: https://pubmed.ncbi.nlm.nih.gov/39113291/
+- Moisturizers: https://www.ncbi.nlm.nih.gov/books/NBK545171/
+- Revitalizing the skin: Exploring the role of barrier repair moisturizers: https://doi.org/10.1111/jocd.16171
 
-## プライバシー
-外部API・分析タグ・データベース・localStorageなし。CSP connect-src none。画像はCanvas内処理。配信サービスの通常のアクセスログは別途確認。OS側のカメラ・写真保存挙動はアプリの管理外。
+上記は保湿剤の作用、角層脂質、製剤設計の根拠。ナイアシンアミド等の個別記載は追加監修が必要。
 
-## 公開前確認
-- 0,30,31,32,33,34,100の分類境界
-- 未入力・小数・負数・101の拒否
-- iOS Safari / Android Chrome の操作とグラフ
-- 写真選択・破損画像・大容量画像・消去
-- ネットワーク検査による測定値・写真の非送信確認
-- 測定器の機種・尺度・閾値の妥当性、成分説明の監修、大学名称使用許可
+## 公開とプライバシー
+GitHub Pages main/root。ビルド不要。CSS/JSにバージョン付きURL。外部API・分析タグ・DB・localStorageなし。画像はCanvas内の画素集計のみ。配信アクセスログおよびOS側の写真保存は別途確認。
 
-現時点では実機検証・科学的妥当性評価未実施。医療診断用ではない。
+## 検証
+全整数境界、未入力・範囲外、iOS/Android、グラフ配置、画像消去、ネットワーク非送信、大学名称使用許可を確認する。実機・公開反映確認未実施。
